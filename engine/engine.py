@@ -87,7 +87,7 @@ def _default_browser_paths():
 BROWSER_APPS = _default_browser_paths()
 
 DEFAULT_CONFIG = {
-    "yuketang_base_url": "https://changjiang.yuketang.cn",
+    "yuketang_base_url": "https://bksycsu.yuketang.cn",
     "browser": "chrome",
     "api_base": "",
     "api_key": "",

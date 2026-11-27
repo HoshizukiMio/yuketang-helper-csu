@@ -48,7 +48,7 @@ struct OcrApiConfig: Codable, Hashable {
 }
 
 struct AppConfig: Codable {
-    var yuketangBaseUrl: String = "https://changjiang.yuketang.cn"
+    var yuketangBaseUrl: String = "https://bksycsu.yuketang.cn"
     var browser: String = "chrome"
     var apiBase: String = ""
     var apiKey: String = ""
